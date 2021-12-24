@@ -23,7 +23,11 @@ Results which may be formatted are as follows:
 
 The areas to be mapped may run into other queries to check the COD Services API if the vector tiles are available to show results on a map. The vector tiles may be brought into the Jupyter environment using the ipyLeaflet extension with the code as shown in the image:
 
-https://github.com/UGA-ITOSHumanitarianGIS/CODV2API/blob/main/Doc/jupyCapture3.PNG?raw=true![ipyLeaflet and COD Services API Vector Tiles](https://github.com/UGA-ITOSHumanitarianGIS/CODV2API/blob/main/Doc/jupyCapture3.PNG?raw=true)
+![COD Services API Vector Tiles in Jupyter using ipyLeaflet](https://github.com/UGA-ITOSHumanitarianGIS/CODV2API/blob/main/Doc/jupyCapture3.PNG?raw=true)
+
+Using the vector tiles from the COD Services API source makes understanding the data are from the OCHA processes with qualified metadata.
+
+Other visualization outputs may more clearly show the users per area on the map and other contexts.
 ***
 
 Helpful resources/Getting Started:
