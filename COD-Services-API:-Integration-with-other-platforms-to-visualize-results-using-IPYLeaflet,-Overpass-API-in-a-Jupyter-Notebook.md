@@ -17,6 +17,7 @@ print("Locations for study OSM Users:")`
 
 The Jupyter Notebook shows the block to run that will parse the results passed in to Overpass to show the results:
 ![Jupyter Notebook OSM query](https://github.com/UGA-ITOSHumanitarianGIS/CODV2API/blob/main/Doc/jupyCapture1.PNG?raw=true)
+An adaptation based on a Martijn van Exel [python wrapper](https://github.com/mvexel/overpass-api-python-wrapper/blob/master/examples/unique_users_for_area.py).
 
 Results which may be formatted are as follows:
 ![Results raw output](https://github.com/UGA-ITOSHumanitarianGIS/CODV2API/blob/main/Doc/jupyCapture2.PNG?raw=true)
