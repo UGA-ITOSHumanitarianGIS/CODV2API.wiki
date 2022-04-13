@@ -31,6 +31,6 @@ The following exercise results in a map showing which country locations have COD
 
 ![Map
 
-Description automatically generated](file:///C:/Users/arusso.OS/AppData/Local/Temp/msohtmlclip1/01/clip_image002.jpg)
+Description automatically generated](![UN GeoHubBoundary source COD Services COD Coverage](https://github.com/UGA-ITOSHumanitarianGIS/CODV2API/blob/main/Doc/Images/GeoHubCODCoverage.png))
 
 Figure 1. Exercise map results using UN Geospatial Hub Global Boundaries, COD Services API (HDX Companion) sources. March 2022
