@@ -1,4 +1,4 @@
-**ArcGIS Pro, Python, ArcPy, Pandas, and COD Services API a GIS How To Mashup**
+![ArcGIS Pro Sesssion](https://github.com/UGA-ITOSHumanitarianGIS/CODV2API/blob/main/Doc/Images/ArcProSess.png)**ArcGIS Pro, Python, ArcPy, Pandas, and COD Services API a GIS How To Mashup**
 
 Provided in partnership UN OCHA, University of Georgia CVIOG ITOS, and USAID
 
@@ -28,6 +28,7 @@ Steps:
 1. Start ArcGIS Pro:
 
 [ArcGIS Pro Session](https://github.com/UGA-ITOSHumanitarianGIS/CODV2API/blob/main/Doc/Images/ArcProSess.png)
+
 2. Boundary geometry is needed. Several sources are available, one includes the Fieldmaps.io global dataset. Credits to Max Malynowsky and Fieldmaps.io for the work bringing disparate sources together to create a global boundaries layer that may be used for these and similar purposes. Download (<https://data.fieldmaps.io/edge-matched/humanitarian/intl/adm1_polygons.shp.zip>) the Global Edge-Matched Layer. Note that the UN Geospatial Hub is the reference for an UN source that is used for other processes including global edge-matched datasets.
 
 3. Unzip the shapefile and copy the files to your local machine for instance, at C:\WorkSpace.
