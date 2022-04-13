@@ -18,3 +18,16 @@ The following exercise results in a map showing which country locations have COD
 (![UN GeoHubBoundary source COD Services COD Coverage](https://github.com/UGA-ITOSHumanitarianGIS/CODV2API/blob/main/Doc/Images/GeoHubCODCoverage.png))
 
 Figure 1. Exercise map results using UN Geospatial Hub Global Boundaries, COD Services API (HDX Companion) sources. March 2022
+
+Exercise Summary
+
+The exercise demonstrates a process of organizing the data sources, reviewing the ArcGIS Pro environment, and generating the outputs through working in the session. Some basic knowledge of working in ArcGIS and scripting in Python is helpful but not required.
+
+Steps:
+
+1. Start ArcGIS Pro:
+
+[ArcGIS Pro Session](https://github.com/UGA-ITOSHumanitarianGIS/CODV2API/blob/main/Doc/Images/ArcProSess.png)
+2. Boundary geometry is needed. Several sources are available, one includes the Fieldmaps.io global dataset. Credits to Max Malynowsky and Fieldmaps.io for the work bringing disparate sources together to create a global boundaries layer that may be used for these and similar purposes. Download (<https://data.fieldmaps.io/edge-matched/humanitarian/intl/adm1_polygons.shp.zip>) the Global Edge-Matched Layer. Note that the UN Geospatial Hub is the reference for an UN source that is used for other processes including global edge-matched datasets.
+
+3. Unzip the shapefile and copy the files to your local machine for instance, at C:\WorkSpace.
