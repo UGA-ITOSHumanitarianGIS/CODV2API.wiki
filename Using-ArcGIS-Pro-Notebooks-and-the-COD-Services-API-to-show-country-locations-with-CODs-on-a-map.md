@@ -15,8 +15,6 @@ Geographic Information Systems (GIS) tools, datasets and delivery mechanisms are
 
 The following exercise results in a map showing which country locations have COD or Common Operational Dataset representation in an ArcGIS Pro session. The process is highlighted in the exercise, to emphasize how to work with the Jupyter Notebook environment in ArcGIS Pro and the COD Services API themes results.
 
-![Map
-
-Description automatically generated](![UN GeoHubBoundary source COD Services COD Coverage](https://github.com/UGA-ITOSHumanitarianGIS/CODV2API/blob/main/Doc/Images/GeoHubCODCoverage.png))
+(![UN GeoHubBoundary source COD Services COD Coverage](https://github.com/UGA-ITOSHumanitarianGIS/CODV2API/blob/main/Doc/Images/GeoHubCODCoverage.png))
 
 Figure 1. Exercise map results using UN Geospatial Hub Global Boundaries, COD Services API (HDX Companion) sources. March 2022
