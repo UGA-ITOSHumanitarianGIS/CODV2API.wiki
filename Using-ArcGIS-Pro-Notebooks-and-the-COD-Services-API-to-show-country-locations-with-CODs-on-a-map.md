@@ -39,7 +39,7 @@ Now the shapefile may be added to the map as a layer. This is typically done thr
 
 Figure 2. Add Data button that allows to browse files and sources of data to add
 
-1. Alternatively, you can add the layer to the map using the notebook.  Launch the notebook environment directly within the ArcGIS Pro session by clicking on the Insert tab. This shows the New Notebook option.
+4. Alternatively, you can add the layer to the map using the notebook.  Launch the notebook environment directly within the ArcGIS Pro session by clicking on the Insert tab. This shows the New Notebook option.
 
 ![ArcPro Session Notebook](https://github.com/UGA-ITOSHumanitarianGIS/CODV2API/blob/main/Doc/Images/ArcProNotebookStart.png)
 
@@ -49,7 +49,7 @@ Figure 3.Notebook tab features
 
 ![ArcPro Notebook import](https://github.com/UGA-ITOSHumanitarianGIS/CODV2API/blob/main/Doc/Images/ArcProNotebookImport.png)
 
-2. If you are new, take a look around. Note the buttons and menu options. If not, proceed to the next step.
+5. If you are new, take a look around. Note the buttons and menu options. If not, proceed to the next step.
 
 If you are new to notebook work, note that the workspace consists of a cell approach to entering statements and blocks of statements. Either the Run button, or  Ctrl + Enter on the keyboard will execute the current cell's statements. The number in brackets, 2 shown in the image above, will increment as the same cell's code is executed. As you start coding and start to run the statements in the cell, a * may appear to let you know there is work occurring and that is why you don't see change or results just yet. You can start another cell with the "plus" icon button. This approach allows for more incremental approach to coding, while still allowing for entire scripts to run in one cell. In this first statement example, import os, the operation loads a library that makes other statements for accessing files (like the downloaded shapefile) on the local machine workable. There will be other similar imports through this exercise. In some cases, there may be the need to install packages and then to import their libraries to make them available, however, these should not be needed here. More on installing external libraries are found here: https://pro.arcgis.com/en/pro-app/2.8/arcpy/get-started/work-with-python-packages.htm.
 
@@ -57,12 +57,12 @@ So, in the next few images, more code is introduced with additional statements i
 
 Note in the second cell shown below, that there is a means to make reference to the session and the map default topographic layer.
 
-3. Enter the code in the second cell as shown and run the cell. The output "Topographic" outside the second cell is the results of the cell when executed. In this way, we can see how the layer is accessed. This layer is the default layer for the map and it is also shown in the "Contents" window.
+6. Enter the code in the second cell as shown and run the cell. The output "Topographic" outside the second cell is the results of the cell when executed. In this way, we can see how the layer is accessed. This layer is the default layer for the map and it is also shown in the "Contents" window.
 
 ![ArcPro Notebook Layer](https://github.com/UGA-ITOSHumanitarianGIS/CODV2API/blob/main/Doc/Images/ArcProNotebookLayer.png)
 ![ArcPro Notebook add layer](https://github.com/UGA-ITOSHumanitarianGIS/CODV2API/blob/main/Doc/Images/ArcProNotebookLayer2.png)
 
-4. The cell that is at position three is the code that loads the boundary layer. Enter it if you are following along and run it.
+7. The cell that is at position three is the code that loads the boundary layer. Enter it if you are following along and run it.
 
 In a new cell, the COD Services API data may be loaded to show which countries have CODs. The url provided when invoked shows that there is a message that an additional library is needed.
 
@@ -70,33 +70,33 @@ In a new cell, the COD Services API data may be loaded to show which countries h
 
 This is where we need another import. Line three shows the requests statement that is resulting in the "NameError" condition. The requests library allows for accessing API data outside the users's machine's local network through the protocols. Note that we used the arcpy reference without one. That is because we are within an ArcGIS Pro session. The requests python function is also installed but it is not available to the session, so we will import it and add the line up in the first cell. Remember we have to run that, so enter Ctrl + Enter in the first cell after adding it. You can add import statements anywhere in code, they are typically added in the beginning for readibility and to organize the code flow in a readible fashion.
 
-5. Add the import requests statement and enter the code and run the last cell. The error is no longer encountered:
+8. Add the import requests statement and enter the code and run the last cell. The error is no longer encountered:
 
 ![ArcPro notebook services requests](https://github.com/UGA-ITOSHumanitarianGIS/CODV2API/blob/main/Doc/Images/ArcProNotebookRequests.png)
 
-6. Now add a line in the first cell again to import json, run it and add the code to review the output of the COD Services API call. This is shown in the image below. This way we can find where we may use the relevant relatable contents or attributes to show the results on the map. The context for the relationship between the two sources is the 3-character country ISO code. The output shows the 3-character code contents grouped by theme, followed by the count of countries.
+9. Now add a line in the first cell again to import json, run it and add the code to review the output of the COD Services API call. This is shown in the image below. This way we can find where we may use the relevant relatable contents or attributes to show the results on the map. The context for the relationship between the two sources is the 3-character country ISO code. The output shows the 3-character code contents grouped by theme, followed by the count of countries.
 
 ![ArcPro Service Results](https://github.com/UGA-ITOSHumanitarianGIS/CODV2API/blob/main/Doc/Images/ArcProNotebookCSThemesResult.png)
 
-7. Find the common bind attribute. To review the layer table and find the correct attribute to join to, right mouse click on the layer in the map contents to get the context menu, which includes the "Attribute table" command:
+10. Find the common bind attribute. To review the layer table and find the correct attribute to join to, right mouse click on the layer in the map contents to get the context menu, which includes the "Attribute table" command:
 
 ![ArcPro Table](https://github.com/UGA-ITOSHumanitarianGIS/CODV2API/blob/main/Doc/Images/ArcProLayerTable.png)
 
 So, comparing results of the COD Services API themes call to the geometry layer, The geometry may be related based on the iso_3 contents, provided the letter case is updated to match. For this first example we are interested in seeing any location for which there is a COD on the map regardless of theme. In the next step, we will arrange the output to have the countries as rows to join to the geometry layer in the map. We will do this using Pandas libraries.
 
-8. Add another import statement to the first cell using the as keyword for standardization purposes:
+11. Add another import statement to the first cell using the as keyword for standardization purposes:
 
 **Import pandas as pd**
 
 Ctrl + Enter to invoke this.
 
-9. In the last cell add the Pandas statements to arrange the output. There will be a long list now of 3-character iso countries preceded by an index instead of two rows by theme: 'Administrative Boundary' or 'Population Statistics'.
+12. In the last cell add the Pandas statements to arrange the output. There will be a long list now of 3-character iso countries preceded by an index instead of two rows by theme: 'Administrative Boundary' or 'Population Statistics'.
 
 ![ArcPro Notebook Pandas](https://github.com/UGA-ITOSHumanitarianGIS/CODV2API/blob/main/Doc/Images/ArcProNotebookPanadas.png)
 
 Once the output is upper case, the data can be joined to match up with the geometry in the world boundaries layer and shown on the map.
 
-10. Add another cell, include the code and run with Ctrl + Enter
+13. Add another cell, include the code and run with Ctrl + Enter
 
 ![ArcPro Pandas Match Case](https://github.com/UGA-ITOSHumanitarianGIS/CODV2API/blob/main/Doc/Images/ArcProNotebookPanadsUpper.png)
 
@@ -110,11 +110,11 @@ Also, the b' denotes that the output is encoded which may impede matching to the
 
 dts = {'names': ('id', 'iso3', 'country'), 'formats':(numpy.uint8, 'U13', '<S256')}
 
-11. In the next cell, enter the code to create the standalone table with organized and formatted contents (array) and join with the geometry layer as shown with the following example:
+14. In the next cell, enter the code to create the standalone table with organized and formatted contents (array) and join with the geometry layer as shown with the following example:
 
 ![ArcPro Join](https://github.com/UGA-ITOSHumanitarianGIS/CODV2API/blob/main/Doc/Images/ArcProNotebookJoin.png)
 
-12. Review the attribute table of the layer. Note the new fields are added based on the join.
+15. Review the attribute table of the layer. Note the new fields are added based on the join.
 
 ![ArcPro Join results](https://github.com/UGA-ITOSHumanitarianGIS/CODV2API/blob/main/Doc/Images/ArcProNotebookJoinTableResults.png)
 Figure 4. Layer with joined attributes from the Notebook exercise
@@ -123,7 +123,7 @@ Also opening the layer table and examining results help verify the results. Scro
 
 ![ArcGIS Join results null values](https://github.com/UGA-ITOSHumanitarianGIS/CODV2API/blob/main/Doc/Images/ArcProNotebookJoinResults2.png)
 
-13. Symbolize based on the ISO3 values using the Unique Value Renderer:
+16. Symbolize based on the ISO3 values using the Unique Value Renderer:
 
 Right click on the layer name added from the join in the "Contents" window and select the "Symbolize" option to get the menu to set the symbols based on the iso3 as shown below:
 ![ArcGIS pro symbolize](https://github.com/UGA-ITOSHumanitarianGIS/CODV2API/blob/main/Doc/Images/ArcProSymbolize.png)
